@@ -47,3 +47,7 @@
      python main.py
      ```
  4.  Results will be saved to `topsis_results.csv` and graphs will be generated.
+
+---
+## Colab Link 
+https://colab.research.google.com/drive/1yDcHqVzWoJoyiQbdodqHEEJMSni782Rn?usp=sharing
