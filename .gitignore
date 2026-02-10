@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project Specific
+# We want to upload results for this assignment, so we do NOT ignore them.
+# topsis_results.csv
+# rankings_graph.png
+# metrics_comparison.png
